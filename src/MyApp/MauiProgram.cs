@@ -4,7 +4,8 @@ namespace MyApp;
 
 public static class MauiProgram
 {
-	public static MauiApp CreateMauiApp()
+	// Phones call CreateMauiApp() as before. The web project passes UseMauiWeb() through the hook.
+	public static MauiApp CreateMauiApp(Action<MauiAppBuilder>? platform = null)
 	{
 		var builder = MauiApp.CreateBuilder();
 		builder
@@ -19,6 +20,7 @@ public static class MauiProgram
 		builder.Logging.AddDebug();
 #endif
 
+		platform?.Invoke(builder);
 		return builder.Build();
 	}
 }
