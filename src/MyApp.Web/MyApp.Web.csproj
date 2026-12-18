@@ -14,4 +14,9 @@
     <ProjectReference Include="..\MyApp\MyApp.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <!-- The app's fonts, images and raw files, served by MauiWeb from Resources/ next to the server. -->
+    <None Include="..\MyApp\Resources\**" CopyToOutputDirectory="PreserveNewest" Link="Resources\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
 </Project>
