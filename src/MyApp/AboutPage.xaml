@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:mw="clr-namespace:MauiWeb;assembly=MauiWeb.Controls"
+             x:Class="MyApp.AboutPage"
+             Title="About"
+             mw:Seo.Description="MyApp runs on Android, iOS, macOS, Windows and as a website, from the same .NET MAUI code.">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="16" MaximumWidthRequest="720">
+            <Label Text="About" Style="{StaticResource Headline}" SemanticProperties.HeadingLevel="Level1" />
+            <Label Text="This page has its own address, /about. Open it directly, reload it or share it: the same page opens." />
+            <Label Text="The app runs on Android, iOS, macOS and Windows, and as this website, from the same .NET MAUI code." />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,4 +1,7 @@
-﻿<ContentPage x:Class="MyApp.MainPage">
+﻿<ContentPage x:Class="MyApp.MainPage"
+             xmlns:mw="clr-namespace:MauiWeb;assembly=MauiWeb.Controls"
+             Title="Home"
+             mw:Seo.Description="A .NET MAUI app that is also a website, made with MauiWeb.">
 
     <ScrollView>
         <VerticalStackLayout

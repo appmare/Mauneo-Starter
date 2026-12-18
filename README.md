@@ -26,6 +26,16 @@ src/
   MyApp.Web/    an ASP.NET Core project that serves MyApp as a website.
 ```
 
+A link to `/about` opens the About tab, an unknown address gets a 404, and every page has its own title and
+description for search engines.
+
+To build the phone app, build the MAUI project itself (the solution also holds the web project, which has no
+phone targets):
+
+```bash
+dotnet build src/MyApp/MyApp.csproj -f net11.0-android
+```
+
 Two projects keep server-only code, such as database access and keys, out of the phone app.
 For a single project instead, see [MauiWeb-Starter-SingleProject](https://github.com/appmare/MauiWeb-Starter-SingleProject).
 
@@ -40,6 +50,8 @@ Read the history to see exactly what a MAUI app needs. Nothing else was edited.
 | 2 | A hook in `CreateMauiApp` | `CreateMauiApp(Action<MauiAppBuilder>? platform = null)`. Phones call it as before. |
 | 3 | The web project | `dotnet new web`, `dotnet add package AppMare.MauiWeb`, a reference to `MyApp`, and `MapMauiWeb` in `Program.cs`. |
 | 4 | Images and fonts | The web project copies `MyApp/Resources` next to the server. |
+| 5 | Port 5280, this README | |
+| 6 | Page addresses and a website navbar | `AppMare.MauiWeb.Controls` in `MyApp` (all targets); the Shell becomes a `TabbedPage` that is a navbar on the web; `AddWebSection` gives Home `/` and About `/about`; `Seo.Description` per page; `TitleFormat` in `Program.cs`. |
 
 The web project's whole `Program.cs`:
 
@@ -53,6 +65,7 @@ var app = builder.Build();
 app.MapMauiWeb(() => MauiProgram.CreateMauiApp(b => b.UseMauiWeb()), options =>
 {
     options.Title = "MyApp";
+    options.TitleFormat = "{0} · MyApp";
     options.LicenseKey = builder.Configuration["MauiWeb:LicenseKey"];
 });
 

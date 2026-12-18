@@ -1,3 +1,4 @@
+using MauiWeb.Navigation;
 using Microsoft.Extensions.Logging;
 
 namespace MyApp;
@@ -15,6 +16,12 @@ public static class MauiProgram
 				fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
 				fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
 			});
+
+		// Pages and their web addresses. Tabs are sections: a link to /about selects the About tab.
+		// On phones and desktops these are ordinary dependency-injection registrations.
+		builder.Services.AddTransient<MainTabs>();
+		builder.Services.AddWebSection<MainPage>("");
+		builder.Services.AddWebSection<AboutPage>("about");
 
 #if DEBUG
 		builder.Logging.AddDebug();

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- The app's tabs. On the website they become a navbar at the top, with a menu button on phones;
+     the phone and desktop apps keep their usual tab bar. -->
+<TabbedPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+            xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+            xmlns:web="clr-namespace:MauiWeb.PlatformConfiguration.WebSpecific;assembly=MauiWeb.Controls"
+            x:Class="MyApp.MainTabs"
+            Title="MyApp"
+            web:TabbedPage.TabBarPlacement="Navbar" />
