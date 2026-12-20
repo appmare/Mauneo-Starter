@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AppMare.MauiWeb" Version="1.0.9" />
+    <PackageReference Include="AppMare.Mauneo" Version="1.1.0" />
   </ItemGroup>
 
   <ItemGroup>
@@ -15,7 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- The app's fonts, images and raw files, served by MauiWeb from Resources/ next to the server. -->
+    <!-- The app's fonts, images and raw files, served by Mauneo from Resources/ next to the server. -->
     <None Include="..\MyApp\Resources\**" CopyToOutputDirectory="PreserveNewest" Link="Resources\%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
 

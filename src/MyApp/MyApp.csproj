@@ -63,7 +63,7 @@
 	<ItemGroup>
 		<PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
 		<!-- Page addresses, search-engine tags and the website navbar, for every target: on phones and desktops these do nothing. -->
-		<PackageReference Include="AppMare.MauiWeb.Controls" Version="1.0.9" />
+		<PackageReference Include="AppMare.Mauneo.Controls" Version="1.1.0" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
 	</ItemGroup>
 
