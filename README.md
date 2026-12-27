@@ -48,7 +48,7 @@ Read the history to see exactly what a MAUI app needs. Nothing else was edited.
 | 0 | A new .NET MAUI app | `dotnet new maui -n MyApp`, untouched. |
 | 1 | Build for plain net11.0 | `net11.0` added to `TargetFrameworks`; `OutputType Exe` only for the phone and desktop targets, so `net11.0` builds as a library. |
 | 2 | A hook in `CreateMauiApp` | `CreateMauiApp(Action<MauiAppBuilder>? platform = null)`. Phones call it as before. |
-| 3 | The web project | `dotnet new web`, `dotnet add package AppMare.Mauneo`, a reference to `MyApp`, and `MapMauneo` in `Program.cs`. |
+| 3 | The web project | `dotnet new web`, `dotnet add package AppMare.Mauneo.Maui`, a reference to `MyApp`, and `MapMauneo` in `Program.cs`. |
 | 4 | Images and fonts | The web project copies `MyApp/Resources` next to the server. |
 | 5 | Port 5280, this README | |
 | 6 | Page addresses and a website navbar | `AppMare.Mauneo.Controls` in `MyApp` (all targets); the Shell becomes a `TabbedPage` that is a navbar on the web; `AddWebSection` gives Home `/` and About `/about`; `Seo.Description` per page; `TitleFormat` in `Program.cs`. |
