@@ -76,7 +76,7 @@ app.Run();
 
 - [Docs](https://mauneo.com/docs.html): page addresses, the website navbar, search engines, deploying.
 - [Live sites](https://mauneo.com/live-sites.html) and the [gallery](https://mauneo.com/gallery.html): every control running in the browser.
-- A live domain needs a license, from $249 a year. Open-source projects and students get one free.
+- A site in production needs a license for each developer, from $599 a year, with a 30-day free trial. Open-source projects and students get one free.
 
 ## License
 
