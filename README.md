@@ -1,6 +1,6 @@
 # Mauneo Starter: a .NET MAUI app that is also a website
 
-The `dotnet new maui` app, served as a website by [Mauneo](https://mauneo.appmare.com) from a second
+The `dotnet new maui` app, served as a website by [Mauneo](https://mauneo.com) from a second
 project. The same XAML pages and C# run on Android, iOS, Mac and Windows, and in the browser.
 
 | Desktop browser | Phone browser, after a tap |
@@ -74,8 +74,8 @@ app.Run();
 
 ## Next
 
-- [Docs](https://mauneo.appmare.com/docs.html): page addresses, the website navbar, search engines, deploying.
-- [Live sites](https://mauneo.appmare.com/live-sites.html) and the [gallery](https://mauneo.appmare.com/gallery.html): every control running in the browser.
+- [Docs](https://mauneo.com/docs.html): page addresses, the website navbar, search engines, deploying.
+- [Live sites](https://mauneo.com/live-sites.html) and the [gallery](https://mauneo.com/gallery.html): every control running in the browser.
 - A live domain needs a license, from $249 a year. Open-source projects and students get one free.
 
 ## License
