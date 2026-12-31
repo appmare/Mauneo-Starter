@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="MyApp.Browser/MyApp.Browser.csproj" />
   <Project Path="MyApp.Web/MyApp.Web.csproj" />
   <Project Path="MyApp/MyApp.csproj" />
 </Solution>

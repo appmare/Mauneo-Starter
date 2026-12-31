@@ -18,12 +18,28 @@ dotnet run --project src/MyApp.Web
 Open <http://localhost:5280>. Mauneo is free on localhost and private hosts, with no key.
 The phone and desktop apps build from `src/MyApp` as usual.
 
+### In the browser, with no server (preview)
+
+`src/MyApp.Browser` publishes the same app as plain web files: its C# becomes JavaScript and runs in the visitor's
+browser. It is one project file; the app itself has no change for it. You also need [Node.js](https://nodejs.org) 22 or
+later, on the computer that builds.
+
+```bash
+cd src/MyApp.Browser
+dotnet run                  # http://localhost:5290
+dotnet publish -c Release   # the site: bin/Release/net11.0/publish/wwwroot
+```
+
+It uses [AppMare.Mauneo.Maui.Browser](https://www.nuget.org/packages/AppMare.Mauneo.Maui.Browser) 1.4.2-preview.3. Which of the two
+to choose: [Mauneo's documentation](https://mauneo.com/docs.html#browser).
+
 ## The layout
 
 ```
 src/
   MyApp/        the MAUI app: pages, view models, resources. Targets net11.0 too.
   MyApp.Web/    an ASP.NET Core project that serves MyApp as a website.
+  MyApp.Browser/  the same website as plain files that run in the visitor's browser (preview).
 ```
 
 A link to `/about` opens the About tab, an unknown address gets a 404, and every page has its own title and
