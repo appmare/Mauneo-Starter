@@ -94,6 +94,10 @@ app.Run();
 - [Live sites](https://mauneo.com/live-sites.html) and the [gallery](https://mauneo.com/gallery.html): every control running in the browser.
 - A site in production needs a license for each developer, from $599 a year, with a 30-day free trial. Open-source projects and students get one free.
 
+## More samples
+
+All the samples, questions and bug reports are in [Mauneo: web support for .NET MAUI](https://github.com/appmare/Mauneo-Maui-Web).
+
 ## License
 
 This sample is MIT. Mauneo itself is a commercial package by [AppMare](https://appmare.com), free for local development.
